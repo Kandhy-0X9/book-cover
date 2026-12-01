@@ -1,0 +1,16 @@
+/*CSS - cascading style sheet*/
+body {
+    text-align: center;
+    color: #ffffff;
+    background-image: url(/images/sky.jpg);
+}
+
+h1, h2 {
+    font-family: "Megrim", Courier, monospace;
+    font-size: 6em;
+    margin-top: 0;
+}
+
+p {
+    font-family: "Science Gothic", sans-serif;
+}
