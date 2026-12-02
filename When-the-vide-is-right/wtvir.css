@@ -1,0 +1,31 @@
+body {
+    text-align: center;
+    background-image: url(/When-the-vide-is-right/images/wtvir.png);
+    background-position: center;
+    background-attachment: fixed;
+}
+h1, h2 {
+    margin-top: 0;
+}
+
+h1 {
+    color: teal;
+    font-family: 'caveat';
+    font-size: 75px;
+
+}
+
+h2, p {
+    color: #054213;
+    font-weight: bolder;
+}
+
+p {
+    margin-top: 55vh;
+
+}
+
+.huge {
+    
+    font-size: 100px;
+}
