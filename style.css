@@ -3,14 +3,25 @@ body {
     text-align: center;
     color: #ffffff;
     background-image: url(/images/sky.jpg);
+    background-attachment: fixed;
+    background-position: center;
 }
 
 h1, h2 {
     font-family: "Megrim", Courier, monospace;
     font-size: 6em;
     margin-top: 0;
+    letter-spacing: 30px;
 }
 
 p {
     font-family: "Science Gothic", sans-serif;
+}
+
+.tm {
+    color: #d3751e;
+}
+
+a {
+    color: inherit;
 }
