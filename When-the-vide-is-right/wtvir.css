@@ -3,6 +3,7 @@ body {
     background-image: url(/When-the-vide-is-right/images/wtvir.png);
     background-position: center;
     background-attachment: fixed;
+    background-repeat: no-repeat;
 }
 h1, h2 {
     margin-top: 0;
@@ -18,11 +19,21 @@ h1 {
 h2, p {
     color: #054213;
     font-weight: bolder;
+
+}
+
+h2{
+    font-size: 30px;
+    font-family: "Outfit";
 }
 
 p {
-    margin-top: 55vh;
-
+    margin-top: 60vh;
+    letter-spacing: 1px;
+    font-family: sans-serif;
+}
+.wtry{
+    font-style: italic;
 }
 
 .huge {
