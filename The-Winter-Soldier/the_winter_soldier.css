@@ -8,18 +8,61 @@
 
 body {
     text-align: center;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
     background-position: center;
     background-attachment: fixed;
     background-repeat: no-repeat;
     background-image: url(/The-Winter-Soldier/images/tws_bg.png);
 }
 
-h1, h2, p{
-    color: rgb(211, 20, 20);
+h1, h2, p, h4{
+    color: #ed1d24;
     font-family: 'Bookmania Regular', serif;
     font-weight: 100;
+    margin: 0;
 }
 
-h3 {
-    color: rgb(255,255,255);
+.logo {
+  background-color: #ed1d24;
+  color: white;
+  width: 110px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto; 
+}
+
+.logo h3 {
+  margin: 0;
+  font-family: Impact, sans-serif;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+.bot{
+    transform: translate(0px, 500px);
+}
+
+h1{
+    
+    font-size: 100px;
+}
+
+h2{
+    font-size: 40px;
+    letter-spacing: normal;
+}
+
+p {
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+h4 {
+    font-weight: lighter;
+    font-size: 30px;
+    margin-top: 0;
 }
