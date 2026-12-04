@@ -14,7 +14,7 @@ body {
     background-position: center;
     background-attachment: fixed;
     background-repeat: no-repeat;
-    background-image: url(/The-Winter-Soldier/images/tws_bg.png);
+    background-image: url(./images/tws_bg.png);
 }
 
 h1, h2, p, h4{

@@ -2,7 +2,7 @@
 body {
     text-align: center;
     color: #ffffff;
-    background-image: url(/artemis/images/sky.jpg);
+    background-image: url(./images/sky.jpg);
     background-attachment: fixed;
     background-position: center;
 }
